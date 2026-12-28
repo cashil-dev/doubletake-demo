@@ -7,6 +7,7 @@ const list = (): string =>
         <li>
           <h2>${tea.name}</h2>
           <p>${tea.kind} from ${tea.origin}</p>
+          <p>Brew for ${tea.minutes} minutes</p>
         </li>`,
     )
     .join('');
