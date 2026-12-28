@@ -9,7 +9,7 @@ const server = createServer((request, response) => {
   if (url.pathname === '/style.css') {
     response.writeHead(200, { 'content-type': 'text/css; charset=utf-8' }).end(style);
   } else if (url.pathname === '/') {
-    response.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(page());
+    response.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(page(url.searchParams.get('q')?.trim() ?? ''));
   } else {
     response.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' }).end('Not found');
   }
