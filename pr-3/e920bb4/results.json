@@ -1,0 +1,37 @@
+{
+  "version": 5,
+  "sha": "e920bb4b0c1482c8dba5c22a7c777780673d4b4a",
+  "baseSha": "a1a1047afad0e42998ce118766abfcf2eb17c87f",
+  "preview": null,
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The app shows a bill",
+      "path": "/",
+      "options": {},
+      "steps": [
+        "Then see \"€80\""
+      ],
+      "before": {
+        "clip": null,
+        "held": false,
+        "error": "Expected to see \"€80\", but it isn't on the page."
+      },
+      "after": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "both": {
+        "sideBySide": "1-side-by-side.webp",
+        "stacked": "1-stacked.webp"
+      },
+      "end": null,
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": []
+}
