@@ -1,4 +1,4 @@
-import { total } from './bill.ts';
+import { tip, total } from './bill.ts';
 
 export const page = (): string => `<!doctype html>
 <html lang="en">
@@ -14,6 +14,7 @@ export const page = (): string => `<!doctype html>
     <main>
       <header>
         <h1>The bill</h1>
+        <p>€${tip} tip included</p>
         <strong>€${total}</strong>
       </header>
     </main>
