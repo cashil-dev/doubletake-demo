@@ -1,0 +1,110 @@
+{
+  "version": 5,
+  "sha": "59168df9f39e91cae738f9c3ebe98b1ffaea2494",
+  "baseSha": "7afe620078a8b8f73fe61f3d99c358c09c071910",
+  "preview": null,
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "Splitting the bill shows what each person pays",
+      "path": "/",
+      "options": {},
+      "steps": [
+        "When type \"4\" into \"How many people?\"",
+        "And click \"Split the bill\"",
+        "Then see \"€20 each\""
+      ],
+      "before": {
+        "clip": null,
+        "held": false,
+        "error": "Nothing on the page says \"How many people?\"."
+      },
+      "after": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "both": {
+        "sideBySide": "1-side-by-side.webp",
+        "stacked": "1-stacked.webp"
+      },
+      "end": null,
+      "verdict": "pass",
+      "reason": null
+    },
+    {
+      "n": 2,
+      "title": "Splitting by nobody asks for a number",
+      "path": "/",
+      "options": {
+        "phone": true,
+        "dark": true
+      },
+      "steps": [
+        "When type \"0\" into \"How many people?\"",
+        "And click \"Split the bill\"",
+        "Then see \"Enter 1 or more people\""
+      ],
+      "before": {
+        "clip": null,
+        "held": false,
+        "error": "Nothing on the page says \"How many people?\"."
+      },
+      "after": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "both": {
+        "sideBySide": "2-side-by-side.webp",
+        "stacked": "2-stacked.webp"
+      },
+      "end": null,
+      "verdict": "pass",
+      "reason": null
+    },
+    {
+      "n": 3,
+      "title": "The bill still shows the total",
+      "path": "/",
+      "options": {
+        "kept": true
+      },
+      "steps": [
+        "Then see \"€80\""
+      ],
+      "before": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "after": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "both": {
+        "sideBySide": "3-side-by-side.webp",
+        "stacked": "3-stacked.webp"
+      },
+      "end": {
+        "look": "different",
+        "reason": null,
+        "before": "3-end-before.png",
+        "after": "3-end-after.png",
+        "spots": [
+          {
+            "before": "3-end-spot-1-before.png",
+            "after": "3-end-spot-1-after.png"
+          }
+        ],
+        "moreSpots": 0
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": []
+}
