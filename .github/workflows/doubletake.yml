@@ -21,6 +21,6 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - uses: CasHil/doubletake/action@36a21f2ef4d58ab715b6cea639cd7cff2812008a
+      - uses: CasHil/doubletake/action@74dd191cfaa139055935bfbf18372898bfc4d3d0
         with:
           start: npm start
