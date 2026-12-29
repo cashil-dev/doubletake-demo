@@ -1,0 +1,49 @@
+{
+  "version": 5,
+  "sha": "1a597d509d1c77b7caea9aa9142e99d48d664841",
+  "baseSha": "7afe620078a8b8f73fe61f3d99c358c09c071910",
+  "preview": null,
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The bill has a tip of 10%",
+      "path": "/",
+      "options": {},
+      "steps": [
+        "Then see \"€8\""
+      ],
+      "before": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "after": {
+        "clip": null,
+        "held": true,
+        "error": null
+      },
+      "both": {
+        "sideBySide": "1-side-by-side.webp",
+        "stacked": "1-stacked.webp"
+      },
+      "end": {
+        "look": "different",
+        "reason": null,
+        "before": "1-end-before.png",
+        "after": "1-end-after.png",
+        "spots": [
+          {
+            "before": "1-end-spot-1-before.png",
+            "after": "1-end-spot-1-after.png"
+          }
+        ],
+        "moreSpots": 0
+      },
+      "verdict": "fail",
+      "reason": "Already holds on the base branch, so it doesn't show this change. Write the criterion from what should be new. If it guards behaviour that must keep working, add \"kept\" to its page options."
+    }
+  ],
+  "pages": []
+}
