@@ -63,3 +63,109 @@ h1 {
 header strong {
   margin-left: auto;
 }
+
+form {
+  display: grid;
+  grid-template-columns: auto 4rem 1fr;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+  padding: 0 1.5rem 1.5rem;
+}
+
+@media (max-width: 26rem) {
+  form {
+    grid-template-columns: 4rem 1fr;
+  }
+
+  label {
+    grid-column: 1 / -1;
+  }
+}
+
+input,
+button {
+  height: 3rem;
+  border: 1px solid light-dark(#7e8fab, #5d7196);
+  border-radius: 0.5rem;
+  font: 600 1.125rem var(--display);
+}
+
+input {
+  width: 100%;
+  background: light-dark(#fff, #0c1526);
+  color: inherit;
+  text-align: center;
+}
+
+button {
+  background: var(--brand);
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid light-dark(#1a5bb5, #86b6ff);
+  outline-offset: 2px;
+}
+
+[role="alert"] {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: light-dark(#b3261e, #ffaaa2);
+}
+
+section {
+  padding: 1.25rem 1.5rem 0;
+  overflow: hidden;
+  background: var(--brand);
+  color: #fff;
+}
+
+section strong {
+  display: block;
+  font: 700 min(4rem, 12.5vw)/1.1 var(--display);
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+section div {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  height: 4.5rem;
+}
+
+section svg {
+  flex: 1;
+  min-width: 0;
+  max-width: 5.875rem;
+  overflow: visible;
+  fill: #fff;
+}
+
+section circle {
+  fill: var(--brand);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  section {
+    animation: open 0.3s cubic-bezier(0.32, 0.08, 0.24, 1);
+  }
+
+  section svg {
+    animation: peek 0.4s calc(0.15s + var(--seat) * 0.05s) cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+
+  @keyframes peek {
+    from {
+      transform: translateY(105%);
+    }
+  }
+
+  @keyframes open {
+    from {
+      clip-path: inset(0 0 100%);
+    }
+  }
+}

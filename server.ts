@@ -14,7 +14,7 @@ const server = createServer((request, response) => {
   if (type !== undefined) {
     response.writeHead(200, { 'content-type': type }).end(readFileSync(new URL(`.${url.pathname}`, import.meta.url)));
   } else if (url.pathname === '/') {
-    response.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(page());
+    response.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(page(url.searchParams.get('people')?.trim() ?? ''));
   } else {
     response.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' }).end('Not found');
   }
